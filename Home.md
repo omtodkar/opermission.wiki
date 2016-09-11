@@ -2,6 +2,7 @@
 
 ---
 **oPermission** is library to reduce the developer's efforts implementing android run-time permissions boilerplate. It is very simple to implement. With **oPermissions** it is not necessary to check for API or Build version requesting permissions. oPermissions have an **AutoExecute** mode, if application is running on API < 23 **oPermission** will automatically execute respective `@GrantedPermission` or `OPermission` with `true` annotated method(s). Library also supports MVP, MVVM, MVC, etc. architectural patterns.
+
 ---
 
 ##How to Use
